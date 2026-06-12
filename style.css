@@ -1,0 +1,8 @@
+
+body{background:#050b14;color:white;font-family:Arial;margin:0}
+nav{padding:15px;background:#08111f}nav a{color:white;margin-right:15px;text-decoration:none}
+.hero{text-align:center;padding:80px 20px}
+.logo{width:280px}
+.btn{display:inline-block;padding:14px 22px;background:#1b8fff;color:white;text-decoration:none;border-radius:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;padding:20px}
+.card{background:#101a2c;padding:20px;border-radius:16px;border:1px solid #1b8fff}
